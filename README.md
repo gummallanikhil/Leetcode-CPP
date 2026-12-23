@@ -71,6 +71,7 @@
 | [0189-rotate-array](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0455-assign-cookies) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Array
 |  |
@@ -118,6 +119,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1539-kth-missing-positive-number) |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [1901-find-a-peak-element-ii](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1901-find-a-peak-element-ii) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -263,6 +265,7 @@
 | [0455-assign-cookies](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0455-assign-cookies) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/3517-smallest-palindromic-rearrangement-i) |
@@ -363,6 +366,7 @@
 | [0678-valid-parenthesis-string](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0678-valid-parenthesis-string) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3693-climbing-stairs-ii](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/3693-climbing-stairs-ii) |
@@ -456,6 +460,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -483,6 +488,7 @@
 ## Meet in the Middle
 |  |
 | ------- |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Ordered Set
 |  |
@@ -491,6 +497,7 @@
 ## Bitmask
 |  |
 | ------- |
+| [1755-closest-subsequence-sum](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/1755-closest-subsequence-sum) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/gummallanikhil/Leetcode-CPP/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
 ## Longest Common Subsequence
 |  |
